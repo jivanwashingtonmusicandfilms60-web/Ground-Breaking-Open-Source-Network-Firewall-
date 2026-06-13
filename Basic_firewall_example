@@ -1,0 +1,7 @@
+from unlimited_network_firewall.firewall import Firewall
+
+fw = Firewall()
+fw.add_rule("ALLOW Node A")
+fw.add_rule("DENY Node B")
+
+print(fw.list_rules())
